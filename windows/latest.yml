@@ -1,8 +1,8 @@
-version: 1.3.22
+version: 1.3.25
 files:
-  - url: Note-Setup-1.3.22.exe
-    sha512: SKXevnCygn1vfS0D7GHsbG5/M4yqB/faAZnNwGiNQVs5VidRCAknn9k1Hrf/ggD2rhaR+ck030lzlCQ+jMbbmQ==
-    size: 82114566
-path: Note-Setup-1.3.22.exe
-sha512: SKXevnCygn1vfS0D7GHsbG5/M4yqB/faAZnNwGiNQVs5VidRCAknn9k1Hrf/ggD2rhaR+ck030lzlCQ+jMbbmQ==
-releaseDate: '2026-12-09T07:36:30.014Z'
+  - url: Note-Setup-1.3.25.exe
+    sha512: GwUtO+eLBqVRmegsm87/J5SvGlSCfYqCxf4a6yPlcJqeLyJeK2EoqA0nmFAeo70nyBg0UlxFqVs88PWgNPyJww==
+    size: 82117340
+path: Note-Setup-1.3.25.exe
+sha512: GwUtO+eLBqVRmegsm87/J5SvGlSCfYqCxf4a6yPlcJqeLyJeK2EoqA0nmFAeo70nyBg0UlxFqVs88PWgNPyJww==
+releaseDate: '2026-12-10T08:47:43.389Z'
